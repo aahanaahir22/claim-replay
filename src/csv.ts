@@ -1,7 +1,7 @@
 import {validDate,type Row, type Snapshot} from './engine.ts';
 export const MAX_BYTES = 350_000;
 export const MAX_ROWS = 5000;
-export type Mapping = {id: string; date: string; zone: string; fare: string; units: 'USD' | 'cents'};
+export type Mapping = {id: string; date: string; zone: string; fare: string; units: 'USD' | 'cents'; depth?: string; kind?: Snapshot['kind']};
 
 export function parseCsv(text: string): {headers: string[]; data: string[][]} {
   if (new TextEncoder().encode(text).length > MAX_BYTES) throw new Error('CSV files must be under 350 KB.');
@@ -39,24 +39,33 @@ export function parseCsv(text: string): {headers: string[]; data: string[][]} {
   return {headers, data:rows};
 }
 
-export function normalize(text: string, mapping: Mapping): Pick<Snapshot,'rows'|'fields'> {
+export function normalize(text: string, mapping: Mapping): Pick<Snapshot,'rows'|'fields'|'kind'> {
   const {headers,data} = parseCsv(text);
-  const columns = [mapping.id,mapping.date,mapping.zone,mapping.fare].filter(Boolean);
+  const earthquake = mapping.kind === 'earthquake';
+  const zoneField = earthquake ? '' : mapping.zone;
+  const fareField = earthquake ? '' : mapping.fare;
+  const depthField = earthquake ? mapping.depth || '' : '';
+  const columns = [mapping.id,mapping.date,zoneField,fareField,depthField].filter(Boolean);
   if (!mapping.id || !mapping.date || columns.some(column => !headers.includes(column)) ||
-      columns.length !== new Set(columns).size) throw new Error('Map record ID and pickup date to distinct columns, plus any optional fields.');
-  const indices = [mapping.id,mapping.date,mapping.zone,mapping.fare].map(column => headers.indexOf(column));
+      columns.length !== new Set(columns).size) throw new Error('Map record ID and date to distinct columns, plus any optional fields.');
+  const indices = [mapping.id,mapping.date,zoneField,fareField,depthField].map(column => headers.indexOf(column));
   const ids = new Set<string>();
   const rows: Row[] = data.map((row,index) => {
-    const [id,date,zone,fare] = indices.map(position => row[position]?.trim() ?? '');
+    const [id,date,zone,fare,depth] = indices.map(position => row[position]?.trim() ?? '');
     if (!id || id.length > 96 || ids.has(id)) throw new Error('Row ' + (index+2) + ' needs a unique, nonempty record ID shorter than 97 characters.');
-    if (!validDate(date)) throw new Error('Row ' + (index+2) + ' needs a valid ISO pickup date (YYYY-MM-DD).');
+    if (!validDate(date)) throw new Error('Row ' + (index+2) + ' needs a valid ISO date (YYYY-MM-DD).');
     ids.add(id);
     if (zone && !/^(?:[1-9]|[1-9]\d|1\d\d|2[0-5]\d|26[0-3])$/.test(zone)) throw new Error('Row ' + (index+2) + ' needs a NYC TLC zone ID from 1 to 263, or a blank.');
     const monetary = mapping.units==='USD' ? /^\d{1,6}(?:\.\d{1,2})?$/ : /^\d{1,8}$/;
     if (fare && !monetary.test(fare)) throw new Error('Row ' + (index+2) + ' has an invalid non-negative fare for the selected units.');
-    return {id,date,zone:zone ? Number(zone) : null,fareCents:fare ? Math.round(Number(fare)*(mapping.units==='USD'?100:1)) : null};
+    if (depth && (!/^-?\d{1,4}(?:\.\d{1,4})?$/.test(depth) || Number(depth) < -10 || Number(depth) > 1000)) {
+      throw new Error('Row ' + (index+2) + ' needs a depth between -10 and 1,000 km, or a blank.');
+    }
+    const depths = earthquake ? {depthKm:depth ? Number(depth) : null} : {};
+    return {id,date,...depths,zone:zone ? Number(zone) : null,fareCents:fare ? Math.round(Number(fare)*(mapping.units==='USD'?100:1)) : null};
   });
-  return {rows, fields:{zone:Boolean(mapping.zone),fare:Boolean(mapping.fare)}};
+  if (earthquake) return {rows,kind:'earthquake',fields:{zone:false,fare:false,depth:Boolean(depthField)}};
+  return {rows,fields:{zone:Boolean(zoneField),fare:Boolean(fareField)}};
 }
 
 export async function fingerprint(text: string): Promise<string> {
