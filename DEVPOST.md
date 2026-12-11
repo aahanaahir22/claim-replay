@@ -1,46 +1,41 @@
 # Claim Replay
 
-**Entrant:** Aahana Ahir
+**Entrant**
+Aahana Ahir · VIT Bhopal University
 
-**Elevator pitch**  
-Your report was correct when you sent it. The data changed. Claim Replay finds which sentences need fixing and shows the calculation behind each change.
+**Tagline**
+Replay a report against revised data, see which sentence changed, and trace the correction to its source records.
 
-**Built with**  
-TypeScript, Vite, Web Workers, HTML, CSS, DuckDB, Vercel
-
-**Try it out**  
-- https://claim-replay.vercel.app
-- https://claim-replay.vercel.app/method.html
-- https://github.com/aahanaahir22/claim-replay
+**Built with**
+TypeScript, Vite, Web Workers, HTML, CSS, Python, DuckDB, Vercel
 
 ## Inspiration
 
-A report can go stale even if a dashboard’s biggest number stays the same. I built Claim Replay so a reviewer can see exactly which sentence changed and why.
+A revised dataset can invalidate a sentence even when the dashboard headline stays the same. In our taxi brief, there are still 384 trips, but the airport pickup share moves from 3.39% to 6.51%. Claim Replay shows which sentence needs an edit and the 12 record changes that explain it.
 
 ## What it does
 
-Claim Replay interprets one supported statement at a time, checks it against the active data snapshot, and proposes a correction when the number changes. The example uses a frozen public TLC extract. A labeled simulation reclassifies 12 pickups, leaving the trip count and average fare unchanged.
+A reviewer opens a report and replays it against an active snapshot. Each claim receives a status, a calculation, and a trace. In the earthquake bulletin, “shallow” admits two report definitions. At 10 km or less, the simulated revision moves the result from 27 of 40 to 31 of 40 events. At 70 km or less, it moves from 34 of 40 to 38 of 40. The reviewer chooses the intended definition and approves an edit that states it explicitly. The unsupported shaking-intensity claim stays open.
 
 ## How it works
 
-The typed interpreter turns a sentence into a bounded calculation plan. A browser Worker executes it against both snapshots. The evidence panel shows the numerator and denominator, changed record IDs, and the execution trace. The user decides whether to apply the proposed wording.
+A local bounded interpreter turns supported sentences into typed plans. A browser Worker validates the plan and computes the result. A clarification answer is tied to the sentence, snapshot fingerprints and date filters. The evidence panel connects planned calculations to revised records. Uploads and local drafts stay on the device.
 
-## What was hard
+## Evaluation
 
-A number and a familiar metric name are insufficient to verify a sentence. The scope and denominator have to agree. I added clarification and missing-column states so that an unsupported calculation remains open.
+The competition release matched 49 of 50 frozen expected statuses and had zero false verifications in that set. The literal baseline matched 22, the initial release 27, and totals-only 19. The upgrade answered 29 claims before clarification and 33 after it received four hypothetical reviewer answers. Records and case-level outputs are public. The grammar still abstains on unsupported scope modifiers, and the labels have no independent human review.
 
-## Evaluation and credits
+## Try it
 
-The public method page includes the corpus, measured results, original source and simulated update. The NYC Taxi and Limousine Commission publishes the source dataset and zone dictionary. The preparation script uses DuckDB. The app uses TypeScript, Vite, browser APIs, and Vercel.
+- [Taxi dispatch](https://claim-replay.vercel.app/?case=taxi)
+- [Earthquake bulletin](https://claim-replay.vercel.app/?case=earthquakes)
+- [Method and evaluation](https://claim-replay.vercel.app/method.html)
+- [Source and setup](https://github.com/aahanaahir22/claim-replay)
 
-## Accomplishments
+## Credits
 
-The trip total stays at 384 while the calculated airport pickup share moves from 13 of 384 (3.39%) to 25 of 384 (6.51%). The review identifies the 12 changed rows. On the frozen 17-case evaluation, the verifier matched all 17 labels, including 10 expected abstentions.
+Original trip records are from the NYC Taxi and Limousine Commission. Earthquake records are from the U.S. Geological Survey ANSS Comprehensive Earthquake Catalog and its contributing networks. Both revised snapshots are controlled simulations. Software dependencies and fixture sources are listed in the repository.
 
-## What I learned
+## Submission fields to complete
 
-A report verifier needs to preserve exactly which rows went into its denominator. I also learned to treat every data snapshot as a separate input so a late result from an earlier run cannot change the current review.
-
-## What’s next
-
-Support richer, explicitly defined metrics and improve phrasing coverage with a larger independently labeled set.
+Use the supplied cover and captioned walkthrough. Add an embeddable video URL from a supported host and review the Devpost form before submitting. The organizer determines whether this local bounded workflow meets its autonomous application requirement.

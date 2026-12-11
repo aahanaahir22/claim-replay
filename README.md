@@ -1,53 +1,40 @@
 # Claim Replay
 
-Your report was correct when you sent it. The data changed. Claim Replay shows which sentences need fixing and the calculation behind each change.
+The data changed. Which sentence breaks? Replay a report against two snapshots, inspect the records that drove the change, and approve a supported correction.
 
-**Demo:** https://claim-replay.vercel.app · [Architecture and evidence](https://claim-replay.vercel.app/method.html)
+- [Taxi dispatch](https://claim-replay.vercel.app/?case=taxi) — 384 trips in both snapshots. A simulated pickup revision moves the airport share from 3.39% to 6.51%.
+- [Earthquake bulletin](https://claim-replay.vercel.app/?case=earthquakes) — a depth revision keeps 40 events. Decide if “shallow” means a maximum depth of 10 or 70 km. At 10 km the share moves from 27/40 to 31/40. At 70 km it moves from 34/40 to 38/40.
+- [Method, provenance and results](https://claim-replay.vercel.app/method.html)
 
-## Try the signature case
+## Run and reproduce
 
-1. Open the yellow taxi dispatch brief. Its original claims agree with the frozen source extract.
-2. Select **Replay simulated update**. The trip count stays at 384 and average fare stays fixed. The airport pickup share moves from 3.39% (13/384) to 6.51% (25/384).
-3. Inspect the old and new numerator and denominator and the changed source trip IDs. Apply the proposed sentence to the draft.
-4. Try **Missing-column case**. The airport claim cannot be checked while the other supported claims still run.
-
-## Run it
-
-Run Node.js 24, then use these commands from a clean checkout.
+Use Node.js 24 and Python 3 for fixture preparation.
 
 ```sh
 npm ci
 npm test
 npm run evaluate
+npm run challenge
 npm run build
 npm run preview
+python3 scripts/prepare-quakes.py
 ```
 
-Use `npm run dev` for development. Start the Vercel project as a Vite app with `npm ci`, `npm run build`, and `dist` as the output directory. The public project currently uses direct source deployments. To automate this step, connect the GitHub repository in Vercel and set `main` as the production branch. To restore a release, redeploy its recorded commit or restore the previous production deployment in Vercel.
+The challenge command compares against the pinned initial engine from Git history. Use a full checkout or fetch commit `6a931754c1d61e72f3eff3585431cd71f4078633`. The checked-in [case-level results](public/data/competition-evaluation.json) and [evaluation protocol](evaluation/protocol.md) describe the corpus, label provenance, coverage, errors and timings.
 
-## Architecture
+## Workflow
 
-The report interpreter maps one supported written claim into a typed plan with a metric, expected value, precision, dates and pickup zones. Unsupported scopes ask for clarification. A browser Worker evaluates a fixed set of calculations using normalized local snapshots. A request ID and snapshot key prevent superseded work from updating the current review. The UI displays evidence and keeps proposed corrections separate until applied. CSV mapping, computation and draft storage stay in the browser. There is no provider credential or server model call in the demo.
+A bounded, local interpreter maps one sentence to a typed plan. An ambiguous depth definition produces an explicit clarification. Its answer is scoped to the sentence, baseline and active snapshot fingerprints, and date filters. A browser Worker evaluates supported calculations. The inspector explains its result, links evidence, and shows a proposed change that requires approval. Applying a correction rechecks it. Review tokens and snapshot IDs discard superseded responses.
 
-## Dataset and reproducibility
+Taxi checks cover trip counts, mean metered fare and airport pickup share. Earthquake checks cover event counts and known-depth shares under an inclusive depth limit. Supported CSV input stays in the browser, with local draft recovery and a redacted export. CSV snapshots need unique IDs, ISO dates, at most 5,000 rows and at most 350 KB each. There is no remote model or API key.
 
-The demo uses a 384-row sample of NYC TLC January 2025 yellow taxi trip data. The original file, zone lookup, selection, source and output hashes are pinned in [the manifest](public/data/manifest.json). Download the two source URLs shown there, verify hashes, install the locked Python version of DuckDB listed below, and run:
+## Data and limits
 
-```sh
-python3 -m pip install -r scripts/requirements.txt
-python3 scripts/prepare-data.py yellow_tripdata_2025-01.parquet taxi_zone_lookup.csv
-```
+- The [TLC manifest](public/data/manifest.json) pins the January 2025 yellow taxi source, local-time window and both snapshot hashes. Use the NYC TLC Parquet and zone lookup with `python3 -m pip install -r scripts/requirements.txt` and `python3 scripts/prepare-data.py yellow_tripdata_2025-01.parquet taxi_zone_lookup.csv`.
+- The [ComCat manifest](public/data/quakes-manifest.json) pins the query, date convention and source and output hashes. The raw CSV is archived under `evaluation/`. The two public sources are credited to the NYC Taxi and Limousine Commission and the U.S. Geological Survey and its contributing networks, respectively.
+- Both updates are deliberately simulated. The earthquake second snapshot is not an official catalog revision. The depth options are report definitions.
+- Phrasing outside the bounded grammar can require clarification, such as “The reviewed dataset logged 384 trips.” The system cannot establish what “reviewed” filters without a definition or field. Shaking intensity is also unsupported. Scores describe the frozen examples, whose labels were prepared without independent human review.
 
-The update is a **simulated** reclassification of 12 eligible pickups, with unchanged dates, fares and record IDs. It is not a reported TLC correction. The figures describe the selected records, not all NYC trips. Metric and missing-value definitions are on the public method page.
+## Deployment and rollback
 
-## Evidence and limits
-
-The [evaluation](public/data/evaluation.json) records the results of the frozen public-extract and synthetic cases. The literal baseline uses exact phrase prefixes with the shared calculation engine. The browser compiler deliberately supports a narrow grammar and specific pickup zones. Unsupported wording and multiple metrics in one sentence require clarification. Local CSVs need unique IDs and ISO dates, with at most 5,000 rows and 350 KB per snapshot. The comparison is limited to the supplied input.
-
-## Release notes
-
-Version 1.0 ships the public TLC signature case, local CSV mapping and draft recovery, row-level evidence, redacted review exports, and the published evaluation.
-
-## Credits
-
-NYC Taxi and Limousine Commission publishes the source trip records, dictionary, and zone lookup. The sample preparation uses DuckDB. The browser application uses TypeScript and Vite. See their upstream repositories for licenses.
+Build the repository as a Vite app with `npm ci`, `npm run build`, and `dist` output. The public project supports direct deployments. Automatic GitHub deploys require the GitHub integration on the Vercel team. The pre-upgrade rollback point is deployment `dpl_B9MVYh56a2BebhxMR8nDqDbd3J6w`. Restore it in Vercel if a production gate fails.

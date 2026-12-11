@@ -19,14 +19,22 @@
 <li>Average fare uses integer cents divided by priced trips and converts the result to USD. Missing fares are omitted. The metric refers to metered fare, excluding separate tips and tolls.</li></ul>
 <div class="buttons"><a href="./data/manifest.json">Snapshot manifest and hashes</a><a href="./data/original.json">Original extract</a><a href="./data/simulated.json">Simulated update</a><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">Official TLC data and documentation</a></div>
 </section>
+<section class="panel"><h2>Earthquake catalog and simulated depth revision</h2>
+<p>The January 2025 UTC ComCat query returned earthquake events of magnitude 5.0 or higher. The bulletin uses the first 40 by event time and ID. The archived extract retains ID, date and depth in kilometers for each selected row. The simulated snapshot sets four depths above 70 km to 8 km, without changing dates or IDs.</p>
+<p>“Shallow” asks for a report definition. Choose 10 or 70 km. The calculation includes events at the selected depth and divides by events with known depth. This simulation leaves 40 events in scope under either definition.</p>
+<div class="buttons"><a href="./?case=earthquakes">Open earthquake bulletin</a><a href="./data/quakes-manifest.json">ComCat manifest and hashes</a><a href="./data/quakes-original.json">Original extract</a><a href="./data/quakes-simulated.json">Simulated update</a><a href="https://earthquake.usgs.gov/data/comcat/">USGS ComCat documentation</a></div>
+</section>
 <section class="panel"><h2>Execution path</h2>
-<ol><li>A local typed phrase compiler resolves exactly one metric, scope and numeric statement or returns a clarification.</li>
+<ol><li>A local typed phrase compiler resolves one metric, scope and numeric statement. An unresolved depth definition prompts a question scoped to the current sentence and inputs.</li>
 <li>A Web Worker evaluates allowlisted operations on the exact snapshots. Values are checked at the sentence’s stated precision.</li>
 <li>The evidence inspector shows the numerator, denominator, changed source record IDs, and measured trace. The correction uses the checked value and stays a draft until accepted.</li></ol>
 <p>CSV rows stay in this browser. Local history holds the normalized snapshots and draft. Export includes claim-level facts and fingerprints without raw source rows. Clear saved data removes the saved draft.</p>
 </section>
 <section class="panel"><h2>Reproducible evaluation</h2>
-<p id="evaluation-summary">Loading measured results…</p>
+<p id="competition-summary">Loading competition evaluation…</p>
+<p><a href="./data/competition-evaluation.json">Download case-level results</a> · <a href="https://github.com/aahanaahir22/claim-replay/blob/main/evaluation/protocol.md">Evaluation protocol</a></p>
+<p>Each comparison uses the same 50 frozen labeled claims. Coverage is the number of claims the system verified or marked changed. Four cases receive a hypothetical reviewer answer in the second pass. The labels were written before implementation without independent human review.</p>
+<p id="evaluation-summary">Loading taxi regression results…</p>
 <p>The row-count baseline treats an equal table size as verified. The literal baseline selects exact phrase prefixes and reuses the calculation engine. The frozen evaluation uses public extract records and labeled synthetic variations. It measures those examples only.</p>
 <p>Known limit: the compiler abstains on prose containing unsupported units, scopes, or multiple metrics. The reviewer can clarify a single supported statement. Timing in the raw report covers warm engine calls on the stated Node.js runtime.</p>
 <p><a href="./data/evaluation.json">Download raw evaluation results</a></p>

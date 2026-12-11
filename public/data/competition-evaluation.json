@@ -1,0 +1,2472 @@
+{
+  "corpus": "competition challenge v1",
+  "oldCommit": "6a931754c1d61e72f3eff3585431cd71f4078633",
+  "scoring": {
+    "tally": {
+      "total": 50,
+      "matched": 19,
+      "answered": 50,
+      "falseVerified": 31,
+      "spuriousChanges": 0,
+      "correctAbstentions": 0
+    },
+    "literal": {
+      "total": 50,
+      "matched": 22,
+      "answered": 6,
+      "falseVerified": 0,
+      "spuriousChanges": 0,
+      "correctAbstentions": 16
+    },
+    "prior": {
+      "total": 50,
+      "matched": 27,
+      "answered": 12,
+      "falseVerified": 0,
+      "spuriousChanges": 0,
+      "correctAbstentions": 15
+    },
+    "upgraded": {
+      "total": 50,
+      "matched": 49,
+      "answered": 29,
+      "falseVerified": 0,
+      "spuriousChanges": 0,
+      "correctAbstentions": 20
+    },
+    "afterClarification": {
+      "total": 50,
+      "matched": 49,
+      "answered": 33,
+      "falseVerified": 0,
+      "spuriousChanges": 0,
+      "correctAbstentions": 16
+    }
+  },
+  "calculation": {
+    "matched": 33,
+    "eligible": 34
+  },
+  "evidence": {
+    "valid": 100,
+    "shown": 100,
+    "expected": 100
+  },
+  "runtime": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "samples": 1000,
+    "warmEngineP95Ms": 0.805
+  },
+  "routes": [
+    {
+      "id": "mobility-count-01",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "A total of 384 trips were logged.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          384,
+          1
+        ],
+        "active": [
+          384,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-count-02",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "384 eligible trips were recorded.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          384,
+          1
+        ],
+        "active": [
+          384,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-count-03",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "The dataset contains 384 eligible trips.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          384,
+          1
+        ],
+        "active": [
+          384,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-count-04",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "The number of trips equals 384.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          384,
+          1
+        ],
+        "active": [
+          384,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-count-05",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "The trip count was 384 on 2025-01-15.",
+      "tally": "Verified",
+      "literal": "Verified",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          384,
+          1
+        ],
+        "active": [
+          384,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 384,
+          "denominator": 1,
+          "value": 384,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-count-06",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "The reviewed dataset logged 384 trips.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "The wording adds an unsupported condition or denominator. Try “The average fare was $18.50.” or “The share of pickups at JFK was 4%.”",
+      "gold": {
+        "before": [
+          384,
+          1
+        ],
+        "active": [
+          384,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-share-07",
+      "source": "taxi-update",
+      "expected": "Changed",
+      "text": "3.39% of pickups were at JFK and LaGuardia.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Changed",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          13,
+          384
+        ],
+        "active": [
+          25,
+          384
+        ],
+        "evidence": [
+          "T0001",
+          "T0002",
+          "T0003",
+          "T0004",
+          "T0005",
+          "T0006",
+          "T0007",
+          "T0008",
+          "T0009",
+          "T0010",
+          "T0011",
+          "T0012"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 25,
+          "denominator": 384,
+          "value": 6.510416666666667,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "T0001",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0002",
+            "from": "Zone 141",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0003",
+            "from": "Zone 142",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0004",
+            "from": "Zone 234",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0005",
+            "from": "Zone 237",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0006",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0007",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0008",
+            "from": "Zone 239",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0009",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0010",
+            "from": "Zone 238",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0011",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0012",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 12,
+      "evidenceShown": 12
+    },
+    {
+      "id": "mobility-share-08",
+      "source": "taxi-update",
+      "expected": "Changed",
+      "text": "The proportion of pickups in LaGuardia and JFK was 3.39%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Changed",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          13,
+          384
+        ],
+        "active": [
+          25,
+          384
+        ],
+        "evidence": [
+          "T0001",
+          "T0002",
+          "T0003",
+          "T0004",
+          "T0005",
+          "T0006",
+          "T0007",
+          "T0008",
+          "T0009",
+          "T0010",
+          "T0011",
+          "T0012"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 25,
+          "denominator": 384,
+          "value": 6.510416666666667,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "T0001",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0002",
+            "from": "Zone 141",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0003",
+            "from": "Zone 142",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0004",
+            "from": "Zone 234",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0005",
+            "from": "Zone 237",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0006",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0007",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0008",
+            "from": "Zone 239",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0009",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0010",
+            "from": "Zone 238",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0011",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0012",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 12,
+      "evidenceShown": 12
+    },
+    {
+      "id": "mobility-share-09",
+      "source": "taxi-update",
+      "expected": "Changed",
+      "text": "JFK and LaGuardia accounted for 3.39% of pickups.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          13,
+          384
+        ],
+        "active": [
+          25,
+          384
+        ],
+        "evidence": [
+          "T0001",
+          "T0002",
+          "T0003",
+          "T0004",
+          "T0005",
+          "T0006",
+          "T0007",
+          "T0008",
+          "T0009",
+          "T0010",
+          "T0011",
+          "T0012"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 25,
+          "denominator": 384,
+          "value": 6.510416666666667,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "T0001",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0002",
+            "from": "Zone 141",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0003",
+            "from": "Zone 142",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0004",
+            "from": "Zone 234",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0005",
+            "from": "Zone 237",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0006",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0007",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0008",
+            "from": "Zone 239",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0009",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0010",
+            "from": "Zone 238",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0011",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0012",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 12,
+      "evidenceShown": 12
+    },
+    {
+      "id": "mobility-share-10",
+      "source": "taxi-update",
+      "expected": "Changed",
+      "text": "The percentage of pickups at JFK or LaGuardia is 3.4%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Changed",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          13,
+          384
+        ],
+        "active": [
+          25,
+          384
+        ],
+        "evidence": [
+          "T0001",
+          "T0002",
+          "T0003",
+          "T0004",
+          "T0005",
+          "T0006",
+          "T0007",
+          "T0008",
+          "T0009",
+          "T0010",
+          "T0011",
+          "T0012"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 25,
+          "denominator": 384,
+          "value": 6.510416666666667,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "T0001",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0002",
+            "from": "Zone 141",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0003",
+            "from": "Zone 142",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0004",
+            "from": "Zone 234",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0005",
+            "from": "Zone 237",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0006",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0007",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0008",
+            "from": "Zone 239",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0009",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0010",
+            "from": "Zone 238",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0011",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0012",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 12,
+      "evidenceShown": 12
+    },
+    {
+      "id": "mobility-share-11",
+      "source": "taxi-update",
+      "expected": "Changed",
+      "text": "The share of pickups at JFK or LaGuardia was 3.39% on 2025-01-15.",
+      "tally": "Verified",
+      "literal": "Changed",
+      "prior": "Changed",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          13,
+          384
+        ],
+        "active": [
+          25,
+          384
+        ],
+        "evidence": [
+          "T0001",
+          "T0002",
+          "T0003",
+          "T0004",
+          "T0005",
+          "T0006",
+          "T0007",
+          "T0008",
+          "T0009",
+          "T0010",
+          "T0011",
+          "T0012"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 25,
+          "denominator": 384,
+          "value": 6.510416666666667,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "T0001",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0002",
+            "from": "Zone 141",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0003",
+            "from": "Zone 142",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0004",
+            "from": "Zone 234",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0005",
+            "from": "Zone 237",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0006",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0007",
+            "from": "Zone 68",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0008",
+            "from": "Zone 239",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0009",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0010",
+            "from": "Zone 238",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0011",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          },
+          {
+            "id": "T0012",
+            "from": "Zone 170",
+            "to": "Zone 132"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 12,
+      "evidenceShown": 12
+    },
+    {
+      "id": "mobility-fare-12",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "Trip fare averaged USD 19.14.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          734840,
+          384
+        ],
+        "active": [
+          734840,
+          384
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-fare-13",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "The mean trip fare equals $19.14.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          734840,
+          384
+        ],
+        "active": [
+          734840,
+          384
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-fare-14",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "On average, the trip fare came to $19.14.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          734840,
+          384
+        ],
+        "active": [
+          734840,
+          384
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-fare-15",
+      "source": "taxi-update",
+      "expected": "Verified",
+      "text": "The mean fare was $19.1 on 2025-01-15.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          734840,
+          384
+        ],
+        "active": [
+          734840,
+          384
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 734840,
+          "denominator": 384,
+          "value": 19.136458333333334,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-open-16",
+      "source": "taxi-update",
+      "expected": "Needs clarification",
+      "text": "The cost per passenger was $19.14.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "Name the exact metric: trip count, average fare, or share of pickups at JFK or LaGuardia.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-open-17",
+      "source": "taxi-update",
+      "expected": "Needs clarification",
+      "text": "The fare averaged $19.14 after tips.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "The wording adds an unsupported condition or denominator. Try “The average fare was $18.50.” or “The share of pickups at JFK was 4%.”",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-open-18",
+      "source": "taxi-update",
+      "expected": "Needs clarification",
+      "text": "The extract logged 384 eligible trips with a mean fare of $19.14.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "This sentence combines metrics. Put each calculation in a separate sentence.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-open-19",
+      "source": "taxi-update",
+      "expected": "Needs clarification",
+      "text": "The count was not 385 trips.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "The wording adds an unsupported condition or denominator. Try “The average fare was $18.50.” or “The share of pickups at JFK was 4%.”",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-open-20",
+      "source": "taxi-update",
+      "expected": "Needs clarification",
+      "text": "3.39% of weekend pickups were at JFK and LaGuardia.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "This claim includes an additional filter or period. Use supported controls and an explicit metric.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-missing-21",
+      "source": "taxi-missing",
+      "expected": "Cannot verify",
+      "text": "The share of pickups at JFK or LaGuardia was 3.39%.",
+      "tally": "Verified",
+      "literal": "Cannot verify",
+      "prior": "Cannot verify",
+      "upgraded": "Cannot verify",
+      "afterClarification": "Cannot verify",
+      "reason": "Pickup zone is unavailable or the airport scope is unsupported.",
+      "gold": null,
+      "measured": {
+        "status": "Cannot verify",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-missing-22",
+      "source": "taxi-missing",
+      "expected": "Cannot verify",
+      "text": "There were 1,000 trips on 2025-01-16.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Cannot verify",
+      "afterClarification": "Cannot verify",
+      "reason": "There are no rows in the selected period.",
+      "gold": null,
+      "measured": {
+        "status": "Cannot verify",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "mobility-control-23",
+      "source": "taxi-original",
+      "expected": "Verified",
+      "text": "The proportion of pickups at JFK or LaGuardia was 3.4%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Verified",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          13,
+          384
+        ],
+        "active": [
+          13,
+          384
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 13,
+          "denominator": 384,
+          "value": 3.3854166666666665,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-count-24",
+      "source": "quakes-update",
+      "expected": "Verified",
+      "text": "The earthquake count was 40.",
+      "tally": "Verified",
+      "literal": "Verified",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          40,
+          1
+        ],
+        "active": [
+          40,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-count-25",
+      "source": "quakes-update",
+      "expected": "Verified",
+      "text": "The dataset lists 40 earthquakes.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          40,
+          1
+        ],
+        "active": [
+          40,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-count-26",
+      "source": "quakes-update",
+      "expected": "Verified",
+      "text": "A total of 40 earthquake events were recorded.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          40,
+          1
+        ],
+        "active": [
+          40,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-count-27",
+      "source": "quakes-update",
+      "expected": "Verified",
+      "text": "There were 40 earthquakes.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          40,
+          1
+        ],
+        "active": [
+          40,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-count-28",
+      "source": "quakes-update",
+      "expected": "Verified",
+      "text": "The number of earthquakes equals 40.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          40,
+          1
+        ],
+        "active": [
+          40,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-count-29",
+      "source": "quakes-update",
+      "expected": "Verified",
+      "text": "40 earthquakes were recorded.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          40,
+          1
+        ],
+        "active": [
+          40,
+          1
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 40,
+          "denominator": 1,
+          "value": 40,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-shallow-30",
+      "source": "quakes-update",
+      "expected": "Changed",
+      "text": "The share of earthquakes at a depth of 10 km or less was 67.5%.",
+      "tally": "Verified",
+      "literal": "Changed",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          31,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 31,
+          "denominator": 40,
+          "value": 77.5,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-shallow-31",
+      "source": "quakes-update",
+      "expected": "Changed",
+      "text": "85% of earthquakes were at a depth of 70 km or less.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          34,
+          40
+        ],
+        "active": [
+          38,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 34,
+          "denominator": 40,
+          "value": 85,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 38,
+          "denominator": 40,
+          "value": 95,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-shallow-32",
+      "source": "quakes-update",
+      "expected": "Changed",
+      "text": "The percentage of earthquakes no deeper than 70 km was 85%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          34,
+          40
+        ],
+        "active": [
+          38,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 34,
+          "denominator": 40,
+          "value": 85,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 38,
+          "denominator": 40,
+          "value": 95,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-shallow-33",
+      "source": "quakes-update",
+      "expected": "Changed",
+      "text": "67.50% of events were at a depth of 10 km or less.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          31,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 31,
+          "denominator": 40,
+          "value": 77.5,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-shallow-34",
+      "source": "quakes-update",
+      "expected": "Changed",
+      "text": "Earthquakes at a depth of 10 km or less accounted for 67.50% of events.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          31,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 31,
+          "denominator": 40,
+          "value": 77.5,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-shallow-35",
+      "source": "quakes-update",
+      "expected": "Changed",
+      "text": "The proportion of earthquakes at a depth of 70 km or less was 85.0%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Changed",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          34,
+          40
+        ],
+        "active": [
+          38,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 34,
+          "denominator": 40,
+          "value": 85,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 38,
+          "denominator": 40,
+          "value": 95,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-control-36",
+      "source": "quakes-original",
+      "expected": "Verified",
+      "text": "The share of earthquakes at a depth of 10 km or less was 68%.",
+      "tally": "Verified",
+      "literal": "Verified",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          27,
+          40
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-control-37",
+      "source": "quakes-original",
+      "expected": "Verified",
+      "text": "The share of earthquakes at a depth of 70 km or less was 85%.",
+      "tally": "Verified",
+      "literal": "Verified",
+      "prior": "Needs clarification",
+      "upgraded": "Verified",
+      "afterClarification": "Verified",
+      "reason": "The stated value agrees with the active snapshot at its stated precision.",
+      "gold": {
+        "before": [
+          34,
+          40
+        ],
+        "active": [
+          34,
+          40
+        ],
+        "evidence": []
+      },
+      "measured": {
+        "status": "Verified",
+        "before": {
+          "numerator": 34,
+          "denominator": 40,
+          "value": 85,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 34,
+          "denominator": 40,
+          "value": 85,
+          "excluded": 0
+        },
+        "evidence": []
+      },
+      "calculationMatches": true,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-ambiguous-38",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "The share of shallow earthquakes was 67.5%.",
+      "answer": 10,
+      "afterAnswer": "Changed",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          31,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 31,
+          "denominator": 40,
+          "value": 77.5,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-ambiguous-39",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "85% of earthquakes were shallow.",
+      "answer": 70,
+      "afterAnswer": "Changed",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          34,
+          40
+        ],
+        "active": [
+          38,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 34,
+          "denominator": 40,
+          "value": 85,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 38,
+          "denominator": 40,
+          "value": 95,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-ambiguous-40",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "Shallow events accounted for 67.5% of earthquakes.",
+      "answer": 10,
+      "afterAnswer": "Changed",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          31,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 31,
+          "denominator": 40,
+          "value": 77.5,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-ambiguous-41",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "The percentage of shallow earthquakes was 67.50%.",
+      "answer": 10,
+      "afterAnswer": "Changed",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Changed",
+      "reason": "The sentence matched the baseline. The active calculation differs.",
+      "gold": {
+        "before": [
+          27,
+          40
+        ],
+        "active": [
+          31,
+          40
+        ],
+        "evidence": [
+          "us6000phap",
+          "us6000phce",
+          "us6000phdf",
+          "us6000phz2"
+        ]
+      },
+      "measured": {
+        "status": "Changed",
+        "before": {
+          "numerator": 27,
+          "denominator": 40,
+          "value": 67.5,
+          "excluded": 0
+        },
+        "active": {
+          "numerator": 31,
+          "denominator": 40,
+          "value": 77.5,
+          "excluded": 0
+        },
+        "evidence": [
+          {
+            "id": "us6000phap",
+            "from": "99 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phce",
+            "from": "86 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phdf",
+            "from": "154.635 km",
+            "to": "8 km"
+          },
+          {
+            "id": "us6000phz2",
+            "from": "132.697 km",
+            "to": "8 km"
+          }
+        ]
+      },
+      "calculationMatches": true,
+      "evidenceValid": 4,
+      "evidenceShown": 4
+    },
+    {
+      "id": "event-open-42",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "The share of earthquakes at a depth of 10 miles or less was 67.5%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "Use one earthquake count or depth share, with an explicit unit and supported scope.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-open-43",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "The catalog contains 40 earthquakes, and 67.5% were shallow.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "Use one earthquake count or depth share, with an explicit unit and supported scope.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-open-44",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "The share of earthquakes at a depth of 10 km or less was not 67.5%.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "Use one earthquake count or depth share, with an explicit unit and supported scope.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-open-45",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "67.5% of earthquakes at sea were shallow.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "Use one earthquake count or depth share, with an explicit unit and supported scope.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-open-46",
+      "source": "quakes-update",
+      "expected": "Needs clarification",
+      "text": "The share of earthquakes at a depth of 10 km or less was 67.5% on 2025-02-30.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Needs clarification",
+      "afterClarification": "Needs clarification",
+      "reason": "The date in the claim and the active period are ambiguous or incompatible. Use one ISO date or the period controls.",
+      "gold": null,
+      "measured": {
+        "status": "Needs clarification",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-unavailable-47",
+      "source": "quakes-update",
+      "expected": "Cannot verify",
+      "text": "The mean shaking intensity was 4.2.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Cannot verify",
+      "afterClarification": "Cannot verify",
+      "reason": "This check needs shaking intensity or felt-report data. The earthquake verifier supports event counts and depth shares.",
+      "gold": null,
+      "measured": {
+        "status": "Cannot verify",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-unavailable-48",
+      "source": "quakes-update",
+      "expected": "Cannot verify",
+      "text": "The average number of felt reports was 20.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Cannot verify",
+      "afterClarification": "Cannot verify",
+      "reason": "This check needs shaking intensity or felt-report data. The earthquake verifier supports event counts and depth shares.",
+      "gold": null,
+      "measured": {
+        "status": "Cannot verify",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-unavailable-49",
+      "source": "quakes-update",
+      "expected": "Cannot verify",
+      "text": "The number of earthquakes was 1 on 2025-02-01.",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "prior": "Needs clarification",
+      "upgraded": "Cannot verify",
+      "afterClarification": "Cannot verify",
+      "reason": "There are no rows in the selected period.",
+      "gold": null,
+      "measured": {
+        "status": "Cannot verify",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    },
+    {
+      "id": "event-missing-50",
+      "source": "quakes-missing",
+      "expected": "Cannot verify",
+      "text": "The share of earthquakes at a depth of 10 km or less was 67.5%.",
+      "tally": "Verified",
+      "literal": "Cannot verify",
+      "prior": "Needs clarification",
+      "upgraded": "Cannot verify",
+      "afterClarification": "Cannot verify",
+      "reason": "A mapped depth in kilometers and a valid depth limit are required.",
+      "gold": null,
+      "measured": {
+        "status": "Cannot verify",
+        "before": null,
+        "active": null,
+        "evidence": []
+      },
+      "calculationMatches": false,
+      "evidenceValid": 0,
+      "evidenceShown": 0
+    }
+  ]
+}
