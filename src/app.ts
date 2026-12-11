@@ -102,10 +102,10 @@ function showInspector(claim?:Claim) {
     if(claim.changes?.length) {
       const details=element('details'); details.open=true;
       details.append(element('summary','Record differences · first '+claim.changes.length));
-      const table=element('table'), head=table.createTHead().insertRow();
+      const table=element('table'), head=table.createTHead().insertRow(), body=table.createTBody();
       for(const col of ['Record','Baseline','Active']) head.append(element('th',col));
       for(const change of claim.changes) {
-        const row=table.insertRow();
+        const row=body.insertRow();
         for(const val of [change.id,change.from,change.to]) row.append(element('td',val));
       }
       details.append(table); root.append(details);
@@ -140,7 +140,11 @@ function showInspector(claim?:Claim) {
   if(!local) {
     const link=element('a','Official TLC source');link.href=manifest.source;
     const metadata=element('a','Snapshot manifest');metadata.href='./data/manifest.json';
-    sources.append(link,metadata);
+    const baseline=element('a','Original extract rows');baseline.href='./data/original.json';
+    sources.append(link,metadata,baseline);
+    if(active.origin==='simulation') {
+      const revised=element('a','Simulated extract rows');revised.href='./data/simulated.json';sources.append(revised);
+    }
   } else sources.append(element('p','Source · mapped local CSV snapshots. Raw rows are kept out of the exported report.','subdued'));
   trace.append(sources);root.append(trace);
 }
@@ -149,7 +153,7 @@ function render() {
   if (!before) return;
   const current=reviewedFor===key();
   for(const item of claims) {
-    const node=button('',()=>{selected=item.id;render();if(innerWidth<761) $('inspector-title').scrollIntoView({block:'start'});},'claim '+(item.status==='Changed'&&current?'changed':''));
+    const node=button('',()=>{selected=item.id;render();holder.querySelector<HTMLElement>('[aria-current=true]')?.focus({preventScroll:true});if(innerWidth<761) $('inspector-title').scrollIntoView({block:'start'});},'claim '+(item.status==='Changed'&&current?'changed':''));
     node.setAttribute('aria-current',String(selected===item.id));
     node.append(current?status(item.status):element('span','Historical','tag open'),element('span',item.text,'text'));
     holder.append(node);
