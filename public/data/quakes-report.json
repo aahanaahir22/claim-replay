@@ -1,0 +1,12 @@
+{
+  "report": [
+    "The catalog contains 40 earthquakes.",
+    "Shallow earthquakes accounted for 67.5% of events.",
+    "Earthquakes at a depth of 70 km or less accounted for 85% of events.",
+    "The average shaking intensity was 4.2."
+  ],
+  "baseline": ["Verified", "Needs clarification", "Verified", "Cannot verify"],
+  "simulation": ["Verified", "Needs clarification", "Changed", "Cannot verify"],
+  "clarification": { "claim": 1, "depthKm": 10, "before": [27, 40], "after": [31, 40], "status": "Changed" },
+  "explicit": { "claim": 2, "before": [34, 40], "after": [38, 40] }
+}

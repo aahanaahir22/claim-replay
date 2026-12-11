@@ -1,0 +1,310 @@
+[
+  {
+    "id": "mobility-count-01",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "A total of 384 trips were logged."
+  },
+  {
+    "id": "mobility-count-02",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "384 eligible trips were recorded."
+  },
+  {
+    "id": "mobility-count-03",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "The dataset contains 384 eligible trips."
+  },
+  {
+    "id": "mobility-count-04",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "The number of trips equals 384."
+  },
+  {
+    "id": "mobility-count-05",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "The trip count was 384 on 2025-01-15."
+  },
+  {
+    "id": "mobility-count-06",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "The reviewed dataset logged 384 trips."
+  },
+  {
+    "id": "mobility-share-07",
+    "source": "taxi-update",
+    "expected": "Changed",
+    "text": "3.39% of pickups were at JFK and LaGuardia."
+  },
+  {
+    "id": "mobility-share-08",
+    "source": "taxi-update",
+    "expected": "Changed",
+    "text": "The proportion of pickups in LaGuardia and JFK was 3.39%."
+  },
+  {
+    "id": "mobility-share-09",
+    "source": "taxi-update",
+    "expected": "Changed",
+    "text": "JFK and LaGuardia accounted for 3.39% of pickups."
+  },
+  {
+    "id": "mobility-share-10",
+    "source": "taxi-update",
+    "expected": "Changed",
+    "text": "The percentage of pickups at JFK or LaGuardia is 3.4%."
+  },
+  {
+    "id": "mobility-share-11",
+    "source": "taxi-update",
+    "expected": "Changed",
+    "text": "The share of pickups at JFK or LaGuardia was 3.39% on 2025-01-15."
+  },
+  {
+    "id": "mobility-fare-12",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "Trip fare averaged USD 19.14."
+  },
+  {
+    "id": "mobility-fare-13",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "The mean trip fare equals $19.14."
+  },
+  {
+    "id": "mobility-fare-14",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "On average, the trip fare came to $19.14."
+  },
+  {
+    "id": "mobility-fare-15",
+    "source": "taxi-update",
+    "expected": "Verified",
+    "text": "The mean fare was $19.1 on 2025-01-15."
+  },
+  {
+    "id": "mobility-open-16",
+    "source": "taxi-update",
+    "expected": "Needs clarification",
+    "text": "The cost per passenger was $19.14."
+  },
+  {
+    "id": "mobility-open-17",
+    "source": "taxi-update",
+    "expected": "Needs clarification",
+    "text": "The fare averaged $19.14 after tips."
+  },
+  {
+    "id": "mobility-open-18",
+    "source": "taxi-update",
+    "expected": "Needs clarification",
+    "text": "The extract logged 384 eligible trips with a mean fare of $19.14."
+  },
+  {
+    "id": "mobility-open-19",
+    "source": "taxi-update",
+    "expected": "Needs clarification",
+    "text": "The count was not 385 trips."
+  },
+  {
+    "id": "mobility-open-20",
+    "source": "taxi-update",
+    "expected": "Needs clarification",
+    "text": "3.39% of weekend pickups were at JFK and LaGuardia."
+  },
+  {
+    "id": "mobility-missing-21",
+    "source": "taxi-missing",
+    "expected": "Cannot verify",
+    "text": "The share of pickups at JFK or LaGuardia was 3.39%."
+  },
+  {
+    "id": "mobility-missing-22",
+    "source": "taxi-missing",
+    "expected": "Cannot verify",
+    "text": "There were 1,000 trips on 2025-01-16."
+  },
+  {
+    "id": "mobility-control-23",
+    "source": "taxi-original",
+    "expected": "Verified",
+    "text": "The proportion of pickups at JFK or LaGuardia was 3.4%."
+  },
+  {
+    "id": "event-count-24",
+    "source": "quakes-update",
+    "expected": "Verified",
+    "text": "The earthquake count was 40."
+  },
+  {
+    "id": "event-count-25",
+    "source": "quakes-update",
+    "expected": "Verified",
+    "text": "The dataset lists 40 earthquakes."
+  },
+  {
+    "id": "event-count-26",
+    "source": "quakes-update",
+    "expected": "Verified",
+    "text": "A total of 40 earthquake events were recorded."
+  },
+  {
+    "id": "event-count-27",
+    "source": "quakes-update",
+    "expected": "Verified",
+    "text": "There were 40 earthquakes."
+  },
+  {
+    "id": "event-count-28",
+    "source": "quakes-update",
+    "expected": "Verified",
+    "text": "The number of earthquakes equals 40."
+  },
+  {
+    "id": "event-count-29",
+    "source": "quakes-update",
+    "expected": "Verified",
+    "text": "40 earthquakes were recorded."
+  },
+  {
+    "id": "event-shallow-30",
+    "source": "quakes-update",
+    "expected": "Changed",
+    "text": "The share of earthquakes at a depth of 10 km or less was 67.5%."
+  },
+  {
+    "id": "event-shallow-31",
+    "source": "quakes-update",
+    "expected": "Changed",
+    "text": "85% of earthquakes were at a depth of 70 km or less."
+  },
+  {
+    "id": "event-shallow-32",
+    "source": "quakes-update",
+    "expected": "Changed",
+    "text": "The percentage of earthquakes no deeper than 70 km was 85%."
+  },
+  {
+    "id": "event-shallow-33",
+    "source": "quakes-update",
+    "expected": "Changed",
+    "text": "67.50% of events were at a depth of 10 km or less."
+  },
+  {
+    "id": "event-shallow-34",
+    "source": "quakes-update",
+    "expected": "Changed",
+    "text": "Earthquakes at a depth of 10 km or less accounted for 67.50% of events."
+  },
+  {
+    "id": "event-shallow-35",
+    "source": "quakes-update",
+    "expected": "Changed",
+    "text": "The proportion of earthquakes at a depth of 70 km or less was 85.0%."
+  },
+  {
+    "id": "event-control-36",
+    "source": "quakes-original",
+    "expected": "Verified",
+    "text": "The share of earthquakes at a depth of 10 km or less was 68%."
+  },
+  {
+    "id": "event-control-37",
+    "source": "quakes-original",
+    "expected": "Verified",
+    "text": "The share of earthquakes at a depth of 70 km or less was 85%."
+  },
+  {
+    "id": "event-ambiguous-38",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "The share of shallow earthquakes was 67.5%.",
+    "answer": 10,
+    "afterAnswer": "Changed"
+  },
+  {
+    "id": "event-ambiguous-39",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "85% of earthquakes were shallow.",
+    "answer": 70,
+    "afterAnswer": "Changed"
+  },
+  {
+    "id": "event-ambiguous-40",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "Shallow events accounted for 67.5% of earthquakes.",
+    "answer": 10,
+    "afterAnswer": "Changed"
+  },
+  {
+    "id": "event-ambiguous-41",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "The percentage of shallow earthquakes was 67.50%.",
+    "answer": 10,
+    "afterAnswer": "Changed"
+  },
+  {
+    "id": "event-open-42",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "The share of earthquakes at a depth of 10 miles or less was 67.5%."
+  },
+  {
+    "id": "event-open-43",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "The catalog contains 40 earthquakes, and 67.5% were shallow."
+  },
+  {
+    "id": "event-open-44",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "The share of earthquakes at a depth of 10 km or less was not 67.5%."
+  },
+  {
+    "id": "event-open-45",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "67.5% of earthquakes at sea were shallow."
+  },
+  {
+    "id": "event-open-46",
+    "source": "quakes-update",
+    "expected": "Needs clarification",
+    "text": "The share of earthquakes at a depth of 10 km or less was 67.5% on 2025-02-30."
+  },
+  {
+    "id": "event-unavailable-47",
+    "source": "quakes-update",
+    "expected": "Cannot verify",
+    "text": "The mean shaking intensity was 4.2."
+  },
+  {
+    "id": "event-unavailable-48",
+    "source": "quakes-update",
+    "expected": "Cannot verify",
+    "text": "The average number of felt reports was 20."
+  },
+  {
+    "id": "event-unavailable-49",
+    "source": "quakes-update",
+    "expected": "Cannot verify",
+    "text": "The number of earthquakes was 1 on 2025-02-01."
+  },
+  {
+    "id": "event-missing-50",
+    "source": "quakes-missing",
+    "expected": "Cannot verify",
+    "text": "The share of earthquakes at a depth of 10 km or less was 67.5%."
+  }
+]
