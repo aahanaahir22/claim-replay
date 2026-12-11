@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Recheck a report against new data and see which sentence needs a correction.">
+<title>Claim Replay — Report verification desk</title>
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+</head>
+<body>
+<header class="topbar">
+  <a href="./" class="brand"><span class="stamp" aria-hidden="true">↶</span>Claim Replay</a>
+  <nav aria-label="Project"><a href="./method.html">Method & evaluation</a><a href="https://github.com/aahanaahir22/claim-replay">Source</a></nav>
+  <span class="privacy">● Local processing</span>
+</header>
+<main class="layout">
+  <section class="mast" aria-labelledby="headline">
+    <div><p class="kicker">REPORT VERIFICATION DESK</p><h1 id="headline">The data changed.<br><em>Which sentence breaks?</em></h1>
+      <p class="lead">Replay the claims against a new snapshot. Trace each change to the calculation and the records behind it.</p></div>
+    <div class="issue-card">
+      <p class="kicker">NYC TLC · YELLOW TAXI</p>
+      <strong>15 January 2025</strong>
+      <p>384 eligible trips in a frozen sample. Try a simulated correction to the pickup zones.</p>
+      <a href="./method.html">See the source and sampling rules ↗</a>
+    </div>
+  </section>
+  <section class="snapshots" aria-label="Snapshot controls">
+     <div><p class="kicker">BASELINE SNAPSHOT</p><strong id="baseline-name">Original extract</strong><code id="baseline-id">Loading…</code></div>
+     <span class="swap" aria-hidden="true">⟶</span>
+     <div><p class="kicker">ACTIVE SNAPSHOT</p><strong id="active-name">Original extract</strong><code id="active-id">Loading…</code></div>
+     <div class="snapshot-actions"><button id="replay" class="primary" type="button" disabled>Replay simulated update <span aria-hidden="true">↗</span></button>
+     <button id="missing" class="secondary" type="button" disabled>Try missing-column case</button></div>
+  </section>
+  <p id="notice" class="notice" role="status" aria-live="polite"></p>
+  <p id="error" class="notice danger" role="alert" hidden></p>
+  <div class="desk">
+    <section class="report panel" aria-labelledby="report-title">
+      <div class="panel-head"><div><p class="kicker">REPORT DRAFT</p><h2 id="report-title">Yellow taxi dispatch brief</h2></div><button id="reset" class="secondary compact" type="button" disabled>Reset example</button></div>
+      <p class="byline" id="report-scope">12:00–13:00 New York time · Selected eligible trips</p>
+      <div id="claims"></div>
+      <div id="count-check" class="count-check" hidden></div>
+    </section>
+    <section class="evidence panel" aria-labelledby="inspector-title">
+      <div class="panel-head"><div><p class="kicker">EVIDENCE INSPECTOR</p><h2 id="inspector-title">What the data says</h2></div></div>
+      <div id="inspector"><p class="subdued">Select a report sentence to inspect its calculation.</p></div>
+    </section>
+  </div>
+  <section class="panel own">
+    <details id="custom"><summary>Review your own report</summary>
+      <p>Upload two CSV snapshots or paste the CSV contents. Map a unique record ID and an ISO pickup date. Optional pickup zone and fare fields enable the other metrics. Limit each snapshot to 5,000 rows and 350 KB. Files stay in this browser.</p>
+      <a href="./data/example.csv" download>Download example CSV</a>
+      <form id="custom-form">
+        <label for="report-input">Report claims, one calculation per sentence</label>
+        <textarea id="report-input" maxlength="5000" required placeholder="The extract recorded 3 eligible trips."></textarea>
+        <div id="source-controls" class="source-controls"></div>
+        <div class="period"><label for="from">Pickup date from<input id="from" type="date"></label><label for="to">Pickup date through<input id="to" type="date"></label></div>
+        <div class="buttons"><button type="submit" class="primary">Run local review</button><button id="clear" type="button" class="secondary">Clear saved data</button></div>
+      </form>
+    </details>
+  </section>
+  <footer><a href="./method.html">Architecture, provenance & evaluation</a><button id="export" class="secondary compact" type="button" disabled>Export review JSON</button></footer>
+</main>
+<script type="module" src="/src/app.ts"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+{
+  "corpus": "claim-replay-v1 · public extract and labeled synthetic perturbations",
+  "scoring": {
+    "tally": {
+      "matched": 5,
+      "total": 17,
+      "falseVerified": 12,
+      "unnecessaryChanges": 0,
+      "correctAbstentions": 0
+    },
+    "literal": {
+      "matched": 16,
+      "total": 17,
+      "falseVerified": 0,
+      "unnecessaryChanges": 0,
+      "correctAbstentions": 10
+    },
+    "replay": {
+      "matched": 17,
+      "total": 17,
+      "falseVerified": 0,
+      "unnecessaryChanges": 0,
+      "correctAbstentions": 10
+    }
+  },
+  "routes": [
+    {
+      "id": "trip-count-stays",
+      "expected": "Verified",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Verified",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "airport-share-changes",
+      "expected": "Changed",
+      "tally": "Verified",
+      "literal": "Changed",
+      "replay": "Changed",
+      "evidenceShown": 12,
+      "evidenceValid": 12
+    },
+    {
+      "id": "fare-stays",
+      "expected": "Verified",
+      "tally": "Verified",
+      "literal": "Verified",
+      "replay": "Verified",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "original-control",
+      "expected": "Verified",
+      "tally": "Verified",
+      "literal": "Verified",
+      "replay": "Verified",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "unknown-zone-column",
+      "expected": "Cannot verify",
+      "tally": "Verified",
+      "literal": "Cannot verify",
+      "replay": "Cannot verify",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "known-zones-denominator",
+      "expected": "Changed",
+      "tally": "Verified",
+      "literal": "Changed",
+      "replay": "Changed",
+      "evidenceShown": 16,
+      "evidenceValid": 16
+    },
+    {
+      "id": "generic-airport",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "vague-claim",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "multiple-metrics",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "wrong-denominator",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "unknown-scope",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "local-date-boundary",
+      "expected": "Verified",
+      "tally": "Verified",
+      "literal": "Verified",
+      "replay": "Verified",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "date-disagrees",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "empty-period",
+      "expected": "Cannot verify",
+      "tally": "Verified",
+      "literal": "Cannot verify",
+      "replay": "Cannot verify",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "round-to-one-decimal",
+      "expected": "Verified",
+      "tally": "Verified",
+      "literal": "Verified",
+      "replay": "Verified",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "no-priced-trips",
+      "expected": "Cannot verify",
+      "tally": "Verified",
+      "literal": "Cannot verify",
+      "replay": "Cannot verify",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    },
+    {
+      "id": "negated-assertion",
+      "expected": "Needs clarification",
+      "tally": "Verified",
+      "literal": "Needs clarification",
+      "replay": "Needs clarification",
+      "evidenceShown": 0,
+      "evidenceValid": 0
+    }
+  ],
+  "evidence": {
+    "valid": 28,
+    "shown": 28
+  },
+  "runtime": {
+    "node": "v24.24.0",
+    "samples": 510,
+    "warmEngineP95Ms": 0.754
+  }
+}

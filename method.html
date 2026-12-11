@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Replay · Method and evaluation</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script type="module" src="/src/method.ts"></script>
+</head>
+<body>
+<header class="topbar"><a href="./" class="brand"><span class="stamp" aria-hidden="true">↶</span>Claim Replay</a><nav><a href="./">Open the report</a><a href="https://github.com/aahanaahir22/claim-replay">GitHub source</a></nav></header>
+<main class="layout method">
+<h1>Method and evaluation</h1>
+<p>Trace each report sentence from its interpretation to a reproducible calculation and snapshot.</p>
+<section class="panel"><h2>Public extract and simulated correction</h2>
+<p>The original snapshot contains the first 384 eligible pickups between noon and 1 p.m. New York local time on 15 January 2025, ordered by timestamp, pickup zone, and fare. The source is the NYC TLC January 2025 yellow taxi Parquet file. Eligible records have a pickup zone from 1 to 263 and a fare between USD 0 and 500.</p>
+<p>The simulated update changes the first 12 non-airport records to JFK pickup zone 132. It keeps record IDs, dates, the trip total and fares unchanged. This is a controlled fixture created for the demonstration.</p>
+<ul><li>Count uses unique record IDs within the selected dates.</li>
+<li>Airport share counts pickup zone 132 for JFK and 138 for LaGuardia. The denominator contains records with known pickup zones.</li>
+<li>Average fare uses integer cents divided by priced trips and converts the result to USD. Missing fares are omitted. The metric refers to metered fare, excluding separate tips and tolls.</li></ul>
+<div class="buttons"><a href="./data/manifest.json">Snapshot manifest and hashes</a><a href="./data/original.json">Original extract</a><a href="./data/simulated.json">Simulated update</a><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">Official TLC data and documentation</a></div>
+</section>
+<section class="panel"><h2>Execution path</h2>
+<ol><li>A local typed phrase compiler resolves exactly one metric, scope and numeric statement or returns a clarification.</li>
+<li>A Web Worker evaluates allowlisted operations on the exact snapshots. Values are checked at the sentence’s stated precision.</li>
+<li>The evidence inspector shows the numerator, denominator, changed source record IDs, and measured trace. The correction uses the checked value and stays a draft until accepted.</li></ol>
+<p>CSV rows stay in this browser. Local history holds the normalized snapshots and draft. Export includes claim-level facts and fingerprints without raw source rows. Clear saved data removes the saved draft.</p>
+</section>
+<section class="panel"><h2>Reproducible evaluation</h2>
+<p id="evaluation-summary">Loading measured results…</p>
+<p>The row-count baseline treats an equal table size as verified. The literal baseline selects exact phrase prefixes and reuses the calculation engine. The frozen evaluation uses public extract records and labeled synthetic variations. It measures those examples only.</p>
+<p>Known limit: the compiler abstains on prose containing unsupported units, scopes, or multiple metrics. The reviewer can clarify a single supported statement. Timing in the raw report covers warm engine calls on the stated Node.js runtime.</p>
+<p><a href="./data/evaluation.json">Download raw evaluation results</a></p>
+</section>
+<section class="panel" id="walkthrough"><h2>Walkthrough</h2><p>Open the public report and choose <strong>Replay simulated update</strong>. Select the changed airport sentence, inspect its calculation, and apply the suggested correction. Then try the missing-column case.</p></section>
+</main></body></html>
